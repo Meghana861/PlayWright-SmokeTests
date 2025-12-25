@@ -1,0 +1,50 @@
+# Backend Requirements for Test Dashboard POC
+
+# Core Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# Testing Framework
+pytest>=7.4.0
+pytest-playwright>=0.4.3
+pytest-asyncio>=0.21.0
+pytest-html>=4.1.0
+pytest-json-report>=1.5.0
+playwright>=1.40.0
+
+# WebSocket and Real-time Communication
+websockets>=12.0
+
+# File System Operations and Utilities
+aiofiles>=23.2.0
+watchdog>=3.0.0
+
+# JSON and Data Processing
+pydantic>=2.5.0
+
+# Environment Configuration
+python-dotenv>=1.0.0
+
+# Date/Time Utilities
+python-dateutil>=2.8.0
+
+# CORS for Frontend Communication
+python-multipart>=0.0.6
+
+# Optional: Database (if you want to persist test results)
+sqlalchemy>=2.0.0
+alembic>=1.13.0
+
+# Optional: Enhanced Logging
+structlog>=23.2.0
+
+# Development Dependencies
+black>=23.12.0
+flake8>=6.1.0
+mypy>=1.7.0
+
+# Optional: API Documentation
+python-jose[cryptography]>=3.3.0
+
+# Optional: Performance Monitoring
+psutil>=5.9.0

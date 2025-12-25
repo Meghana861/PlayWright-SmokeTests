@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+
+# Logs and test results
+*.log
+logs/
+test-results/
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Coverage
+.coverage
+htmlcov/
+
+# Reports
+*.html
+
+# Misc
+*.bak
+*.swp
+*.tmp
+
+# Ignore frontend and test-dashboard node_modules
+frontend/node_modules/
+test-dashboard/node_modules/
